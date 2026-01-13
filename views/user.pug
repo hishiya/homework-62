@@ -1,0 +1,10 @@
+doctype html
+html
+    head
+        title Профіль користувача
+        link(rel="stylesheet", href="/style.css")
+    body
+        h1 Профіль: #{user.name}
+        p ID: #{user.id}
+        p Роль: #{user.role}
+        a(href="/users") Повернутися до списку

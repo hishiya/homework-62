@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Блог</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<h1>Список статей</h1>
+<ul>
+    <% articles.forEach(function(article) { %>
+        <li>
+            <a href="/articles/<%= article.id %>">
+                <%= article.title %>
+            </a>
+        </li>
+    <% }); %>
+</ul>
+</body>
+</html>
